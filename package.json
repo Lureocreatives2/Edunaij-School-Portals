@@ -12,7 +12,7 @@
     "@fortawesome/fontawesome-free": "7.3.1",
     "@popperjs/core": "2.11.8",
     "bootstrap": "5.3.9",
-    "datatables.net": "3.1.5",
+    "datatables.net": "3.1.6",
     "datatables.net-bs5": "3.1.5",
     "jquery": "3.8.0",
     "select2": "4.1.1"
